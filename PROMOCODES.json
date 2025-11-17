@@ -1,0 +1,14 @@
+{
+  "NEWYEAR50": {
+    "discount": 50,
+    "type": "percent",
+    "one_time": true,
+    "used_by": []
+  },
+  "SALE100": {
+    "discount": 50,
+    "type": "fixed",
+    "one_time": false,
+    "used_by": []
+  }
+}

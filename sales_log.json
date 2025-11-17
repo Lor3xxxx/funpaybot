@@ -1,0 +1,3644 @@
+[
+    {
+        "order_id": "1762516710",
+        "user_id": 8172693975,
+        "username": "egogogl",
+        "phone": "7383",
+        "total": 1100,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 3,
+                "name": "Test",
+                "price": 1100,
+                "cost_price": 1100,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-07 17:58:30"
+    },
+    {
+        "order_id": "1762517538",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "8383",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 3,
+                "name": "Test",
+                "price": 1100,
+                "cost_price": 1099,
+                "qty": 2
+            }
+        ],
+        "created_at": "2025-11-07 18:12:18"
+    },
+    {
+        "order_id": "1762519445",
+        "user_id": 961181100,
+        "username": "blttv07",
+        "phone": "+996 555 306 906",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 0,
+                "name": "4 Touch",
+                "price": 800,
+                "cost_price": 400,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-07 12:44:05"
+    },
+    {
+        "order_id": "1762525446",
+        "user_id": 7478490047,
+        "username": "xertter",
+        "phone": "+996 703 700 222",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 30,
+                "name": "Crazy Mix",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-07 14:24:06"
+    },
+    {
+        "order_id": "1762525508",
+        "user_id": 6477867099,
+        "username": "Qwertytembai",
+        "phone": "+996 774 214 171",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 10,
+                "name": "Клубника Малина",
+                "price": 2200,
+                "cost_price": 1300,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-07 14:25:08"
+    },
+    {
+        "order_id": "1762526679",
+        "user_id": 203949539,
+        "username": "cexybebe",
+        "phone": "+996501412777",
+        "total": 6400,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 0,
+                "name": "Черника Вишня Клюква",
+                "price": 3200,
+                "cost_price": 1900,
+                "qty": 2
+            }
+        ],
+        "created_at": "2025-11-07 14:44:39"
+    },
+    {
+        "order_id": "1762528901",
+        "user_id": 8172693975,
+        "username": "egogogl",
+        "phone": "7282",
+        "total": 13200,
+        "items": [
+            {
+                "category": "Картриджи",
+                "index": 0,
+                "name": "Vaporesso",
+                "price": 450,
+                "cost_price": 250,
+                "qty": 1
+            },
+            {
+                "category": "Жидкости",
+                "index": 0,
+                "name": "Ягодный Лимонад",
+                "price": 750,
+                "cost_price": 400,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 19,
+                "name": "Лайм Мята",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 20,
+                "name": "Redbull Cola",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 21,
+                "name": "Персик Йогурт",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 22,
+                "name": "Redbull Апельсин",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 23,
+                "name": "tabak мята",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 17,
+                "name": "Burn",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 2
+            },
+            {
+                "category": "Снюс",
+                "index": 16,
+                "name": "Monster",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 13,
+                "name": "Redbull. Тропик Фрукты",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 24,
+                "name": "Redbull Черника",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 14,
+                "name": "Бабл Фреш",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 11,
+                "name": "Blueberry Jam",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 12,
+                "name": "Redbull Персик",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 1,
+                "name": "Redbull Classic",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 18,
+                "name": "Adrenaline",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-07 15:21:41"
+    },
+    {
+        "order_id": "1762528980",
+        "user_id": 8172693975,
+        "username": "egogogl",
+        "phone": "7383",
+        "total": 17200,
+        "items": [
+            {
+                "category": "Картриджи",
+                "index": 0,
+                "name": "Vaporesso",
+                "price": 450,
+                "cost_price": 250,
+                "qty": 1
+            },
+            {
+                "category": "Жидкости",
+                "index": 0,
+                "name": "Ягодный Лимонад",
+                "price": 750,
+                "cost_price": 400,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 19,
+                "name": "Лайм Мята",
+                "price": 800,
+                "cost_price": 0,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 20,
+                "name": "Redbull Cola",
+                "price": 800,
+                "cost_price": 0,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 21,
+                "name": "Персик Йогурт",
+                "price": 800,
+                "cost_price": 0,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 22,
+                "name": "Redbull Апельсин",
+                "price": 800,
+                "cost_price": 0,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 23,
+                "name": "tabak мята",
+                "price": 800,
+                "cost_price": 0,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 17,
+                "name": "Burn",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 2
+            },
+            {
+                "category": "Снюс",
+                "index": 16,
+                "name": "Monster",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 2
+            },
+            {
+                "category": "Снюс",
+                "index": 13,
+                "name": "Redbull. Тропик Фрукты",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 2
+            },
+            {
+                "category": "Снюс",
+                "index": 24,
+                "name": "Redbull Черника",
+                "price": 800,
+                "cost_price": 0,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 14,
+                "name": "Бабл Фреш",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 2
+            },
+            {
+                "category": "Снюс",
+                "index": 11,
+                "name": "Blueberry Jam",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 2
+            },
+            {
+                "category": "Снюс",
+                "index": 12,
+                "name": "Redbull Персик",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 1,
+                "name": "Redbull Classic",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 18,
+                "name": "Adrenaline",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 15,
+                "name": "Redbull Cola",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-07 15:23:00"
+    },
+    {
+        "order_id": "1762530171",
+        "user_id": 7299169432,
+        "username": "q22892",
+        "phone": "997 090 615",
+        "total": 825,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 12,
+                "name": "Кола",
+                "price": 825,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-07 15:42:51"
+    },
+    {
+        "order_id": "1762531505",
+        "user_id": 7786632795,
+        "username": "Alexsand7282",
+        "phone": "+996555963009",
+        "total": 750,
+        "items": [
+            {
+                "category": "Жидкости",
+                "index": 0,
+                "name": "Гранат Мармелад",
+                "price": 750,
+                "cost_price": 0,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-07 16:05:05"
+    },
+    {
+        "order_id": "1762531696",
+        "user_id": 869258695,
+        "username": null,
+        "phone": "+996550425225",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 8,
+                "name": "Кислый Мармелад",
+                "price": 2200,
+                "cost_price": 1300,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-07 16:08:16"
+    },
+    {
+        "order_id": "1762533850",
+        "user_id": 1183229318,
+        "username": "shiraichin",
+        "phone": "+996705301204",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 4,
+                "name": "4 Touch Grey",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-07 16:44:10"
+    },
+    {
+        "order_id": "1762535275",
+        "user_id": 790612249,
+        "username": "stasy_poletaeva",
+        "phone": "+996550181719",
+        "total": 2400,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 2,
+                "name": "Леденец Кислое яблоко",
+                "price": 2400,
+                "cost_price": 1900,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-07 17:07:55"
+    },
+    {
+        "order_id": "1762574269",
+        "user_id": 777481779,
+        "username": null,
+        "phone": "+996 557 20 30 85",
+        "total": 2400,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 0,
+                "name": "Redbull Classic",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 6,
+                "name": "5 Touch Green",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 7,
+                "name": "Лесные Ягоды Малина",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-08 03:57:49"
+    },
+    {
+        "order_id": "1762577943",
+        "user_id": 8172693975,
+        "username": "egogogl",
+        "phone": "33",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 4,
+                "name": "Клубника Киви",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-08 04:59:03"
+    },
+    {
+        "order_id": "1762578508",
+        "user_id": 7447082034,
+        "username": "imbayell",
+        "phone": "+996502331106",
+        "total": 2000,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 11,
+                "name": "Персик Ягоды",
+                "price": 2000,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-08 05:08:28"
+    },
+    {
+        "order_id": "1762579120",
+        "user_id": 8164524722,
+        "username": "Rokky755",
+        "phone": "0559377399",
+        "total": 825,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 12,
+                "name": "Виноград",
+                "price": 825,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-08 05:18:40"
+    },
+    {
+        "order_id": "1762581142",
+        "user_id": 6371647578,
+        "username": "isitern",
+        "phone": "+996707285476",
+        "total": 1600,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 15,
+                "name": "50",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 7,
+                "name": "Лесные Ягоды Малина",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-08 05:52:22"
+    },
+    {
+        "order_id": "1762581731",
+        "user_id": 876396711,
+        "username": "emlbkv12",
+        "phone": "996705361751",
+        "total": 750,
+        "items": [
+            {
+                "category": "Жидкости",
+                "index": 0,
+                "name": "Rickmorty Гранат мармелад",
+                "price": 750,
+                "cost_price": 0,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-08 06:02:11"
+    },
+    {
+        "order_id": "1762582454",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "44",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 5,
+                "name": "Вишня",
+                "price": 2200,
+                "cost_price": 1300,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-08 06:14:14"
+    },
+    {
+        "order_id": "1762584868",
+        "user_id": 6413042604,
+        "username": null,
+        "phone": "+996 555 966 614",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 10,
+                "name": "Кактус Лимон",
+                "price": 2200,
+                "cost_price": 0,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-08 06:54:28"
+    },
+    {
+        "order_id": "1762590177",
+        "user_id": 5875287982,
+        "username": null,
+        "phone": "0554000796",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 4,
+                "name": "Огурец Ледяной Лайм",
+                "price": 2200,
+                "cost_price": 1300,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-08 08:22:57"
+    },
+    {
+        "order_id": "1762591317",
+        "user_id": 1747426932,
+        "username": null,
+        "phone": "0990202101",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 7,
+                "name": "Лесные Ягоды Малина",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-08 08:41:57"
+    },
+    {
+        "order_id": "1762597322",
+        "user_id": 6822086752,
+        "username": "ItsPulsedfs",
+        "phone": "+996 502 22 11 30",
+        "total": 1000,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 33,
+                "name": "Виноград",
+                "price": 1000,
+                "cost_price": 500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-08 10:22:02"
+    },
+    {
+        "order_id": "1762600276",
+        "user_id": 1197078954,
+        "username": "smok_kg",
+        "phone": "05358996448",
+        "total": 4800,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 26,
+                "name": "Клубника Арбуз",
+                "price": 2400,
+                "cost_price": 1500,
+                "qty": 2
+            }
+        ],
+        "created_at": "2025-11-08 11:11:16"
+    },
+    {
+        "order_id": "1762601281",
+        "user_id": 8172693975,
+        "username": "egogogl",
+        "phone": "66",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 11,
+                "name": "Мята",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-08 11:28:01"
+    },
+    {
+        "order_id": "1762602513",
+        "user_id": 7497622119,
+        "username": "featcrime",
+        "phone": "+996 709100178",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 3,
+                "name": "Морская Соль Лимон",
+                "price": 2200,
+                "cost_price": 1300,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-08 11:48:33"
+    },
+    {
+        "order_id": "1762602995",
+        "user_id": 5881289301,
+        "username": "elzrrx",
+        "phone": "+996703886852",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 27,
+                "name": "Апельсиновая Газировка",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-08 11:56:35"
+    },
+    {
+        "order_id": "1762603546",
+        "user_id": 1489984834,
+        "username": "zhmuromec",
+        "phone": "+996755747778",
+        "total": 2400,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 38,
+                "name": "Клубника Арбуз",
+                "price": 2400,
+                "cost_price": 0,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-08 12:05:46"
+    },
+    {
+        "order_id": "1762606667",
+        "user_id": 1081973705,
+        "username": "fnati_01",
+        "phone": "0558669559",
+        "total": 2400,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 5,
+                "name": "5 Touch Black",
+                "price": 800,
+                "cost_price": 400,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 4,
+                "name": "4 Touch Grey",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 3,
+                "name": "3 Touch Blue",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-08 12:57:47"
+    },
+    {
+        "order_id": "1762615608",
+        "user_id": 6899877074,
+        "username": "princeee67",
+        "phone": "+996708396507",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 12,
+                "name": "Кислый Мармелад",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-08 15:26:48"
+    },
+    {
+        "order_id": "1762615913",
+        "user_id": 6899877074,
+        "username": "princeee67",
+        "phone": "+996708396507",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 8,
+                "name": "Лайм Мята",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-08 15:31:53"
+    },
+    {
+        "order_id": "1762619175",
+        "user_id": 1584717830,
+        "username": null,
+        "phone": "+996755779191",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 9,
+                "name": "Siberia",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-08 16:26:15"
+    },
+    {
+        "order_id": "1762622431",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "+996 555 123 456",
+        "total": 2400,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 1,
+                "name": "Чай Лесные Ягоды",
+                "price": 2400,
+                "cost_price": 1300,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-08 17:20:31"
+    },
+    {
+        "order_id": "1762641396",
+        "user_id": 7065411585,
+        "username": "asan0vvle",
+        "phone": "+996 509216246",
+        "total": 825,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 10,
+                "name": "Кола",
+                "price": 825,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-08 22:36:36"
+    },
+    {
+        "order_id": "1762665224",
+        "user_id": 1546444969,
+        "username": "Plague_monk",
+        "phone": "3 мкр, дом 30",
+        "total": 6600,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 12,
+                "name": "Ледяной Арбуз",
+                "price": 3300,
+                "cost_price": 2200,
+                "qty": 2
+            }
+        ],
+        "created_at": "2025-11-09 05:13:44"
+    },
+    {
+        "order_id": "1762669685",
+        "user_id": 1050391055,
+        "username": "Zla9Samsa",
+        "phone": "+996554220116",
+        "total": 6600,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 14,
+                "name": "Банановое Мороженное",
+                "price": 3300,
+                "cost_price": 2200,
+                "qty": 1
+            },
+            {
+                "category": "Одноразки",
+                "index": 15,
+                "name": "Малиновая Кола",
+                "price": 3300,
+                "cost_price": 2200,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-09 06:28:05"
+    },
+    {
+        "order_id": "1762670158",
+        "user_id": 1236568195,
+        "username": "aiteginp2p",
+        "phone": "+996550701833",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 5,
+                "name": "5 Touch Black",
+                "price": 800,
+                "cost_price": 400,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-09 06:35:58"
+    },
+    {
+        "order_id": "1762670374",
+        "user_id": 8122855819,
+        "username": "Derzai1996",
+        "phone": "Школа #5",
+        "total": 3152.0,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 8,
+                "name": "Кислое яблоко",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            },
+            {
+                "category": "Одноразки",
+                "index": 24,
+                "name": "Арбуз Клубника",
+                "price": 1000,
+                "cost_price": 800,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-09 06:39:34"
+    },
+    {
+        "order_id": "1762685222",
+        "user_id": 1055385529,
+        "username": "iskndrv0506",
+        "phone": "+996 502 320 999",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 7,
+                "name": "Лесные Ягоды Малина",
+                "price": 800,
+                "cost_price": 400,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-09 10:47:02"
+    },
+    {
+        "order_id": "1762688095",
+        "user_id": 6632394517,
+        "username": null,
+        "phone": "+996 556 606 007",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 0,
+                "name": "Redbull Classic",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-09 11:34:55"
+    },
+    {
+        "order_id": "1762690957",
+        "user_id": 1743372011,
+        "username": "Vavilonvalf",
+        "phone": "+996 709 174249",
+        "total": 3300,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 13,
+                "name": "Ананасовый Лимонад",
+                "price": 3300,
+                "cost_price": 1700,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-09 12:22:37"
+    },
+    {
+        "order_id": "1762692148",
+        "user_id": 537818171,
+        "username": "ascarsashov",
+        "phone": "+996555663371",
+        "total": 1600,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 7,
+                "name": "Odens",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 2
+            }
+        ],
+        "created_at": "2025-11-09 12:42:28"
+    },
+    {
+        "order_id": "1762694012",
+        "user_id": 997965033,
+        "username": "jakhon_19",
+        "phone": "+996 555 606 177",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 0,
+                "name": "Redbull Classic",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-09 13:13:32"
+    },
+    {
+        "order_id": "1762699193",
+        "user_id": 7703964921,
+        "username": "ssez1q",
+        "phone": "0707903235",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 7,
+                "name": "Кислое яблоко",
+                "price": 2200,
+                "cost_price": 2200,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-09 14:39:53"
+    },
+    {
+        "order_id": "1762699851",
+        "user_id": 7703964921,
+        "username": "ssez1q",
+        "phone": "0707903235",
+        "total": 2000,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 3,
+                "name": "Кола",
+                "price": 2000,
+                "cost_price": 1300,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-09 14:50:51"
+    },
+    {
+        "order_id": "1762701321",
+        "user_id": 944946449,
+        "username": "bekamsu",
+        "phone": "+996773813005",
+        "total": 750,
+        "items": [
+            {
+                "category": "Жидкости",
+                "index": 0,
+                "name": "Ягодный Лимонад Zong",
+                "price": 750,
+                "cost_price": 0,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-09 15:15:21"
+    },
+    {
+        "order_id": "1762703229",
+        "user_id": 774681759,
+        "username": "thxgame",
+        "phone": "+996 555 803 049",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 4,
+                "name": "Груша Лимон",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-09 15:47:09"
+    },
+    {
+        "order_id": "1762704345",
+        "user_id": 7844190296,
+        "username": null,
+        "phone": "+996 555 123 456",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 11,
+                "name": "Дикое яблоко",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-09 16:05:45"
+    },
+    {
+        "order_id": "1762705341",
+        "user_id": 501104453,
+        "username": "Limaarr",
+        "phone": "0700 три нуля траляля",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 13,
+                "name": "Monster",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-09 16:22:21"
+    },
+    {
+        "order_id": "1762707170",
+        "user_id": 7421145409,
+        "username": "Nishixyilooooooo",
+        "phone": "+996706130824",
+        "total": 2300,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 9,
+                "name": "Зеленое Яблоко Лед",
+                "price": 2300,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-09 16:52:50"
+    },
+    {
+        "order_id": "1762746504",
+        "user_id": 8481960240,
+        "username": null,
+        "phone": "+996552050559",
+        "total": 6600,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 5,
+                "name": "Манговое мороженное",
+                "price": 3300,
+                "cost_price": 2200,
+                "qty": 2
+            }
+        ],
+        "created_at": "2025-11-10 03:48:24"
+    },
+    {
+        "order_id": "1762756524",
+        "user_id": 5025602280,
+        "username": "Chiitrrra",
+        "phone": "+996 552 110 606",
+        "total": 3300,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 6,
+                "name": "Черника Малина",
+                "price": 3300,
+                "cost_price": 2200,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-10 06:35:24"
+    },
+    {
+        "order_id": "1762758446",
+        "user_id": 6982184539,
+        "username": "slm7qxx",
+        "phone": "+996 708629412",
+        "total": 3300,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 6,
+                "name": "Малиновая Кола",
+                "price": 3300,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-10 07:07:26"
+    },
+    {
+        "order_id": "1762759455",
+        "user_id": 6051618074,
+        "username": null,
+        "phone": "+996708629412",
+        "total": 3300,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 5,
+                "name": "Фруктовый сок",
+                "price": 3300,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-10 07:24:15"
+    },
+    {
+        "order_id": "1762760060",
+        "user_id": 1045957438,
+        "username": null,
+        "phone": "+996 557 777294",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 4,
+                "name": "Кактус Лимон",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-10 07:34:20"
+    },
+    {
+        "order_id": "1762761686",
+        "user_id": 8082018195,
+        "username": null,
+        "phone": "+996555305450",
+        "total": 2000,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 2,
+                "name": "Клубника Банан",
+                "price": 2000,
+                "cost_price": 1300,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-10 08:01:26"
+    },
+    {
+        "order_id": "1762767114",
+        "user_id": 837205373,
+        "username": "beam1510",
+        "phone": "0506505205",
+        "total": 1000,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 6,
+                "name": "Мята Сахар",
+                "price": 1000,
+                "cost_price": 500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-10 09:31:54"
+    },
+    {
+        "order_id": "1762770012",
+        "user_id": 1745891365,
+        "username": null,
+        "phone": "+996701262679",
+        "total": 2150,
+        "items": [
+            {
+                "category": "Картриджи",
+                "index": 0,
+                "name": "Vaporesso",
+                "price": 450,
+                "cost_price": 250,
+                "qty": 3
+            },
+            {
+                "category": "Снюс",
+                "index": 0,
+                "name": "3 Touch blue",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-10 10:20:12"
+    },
+    {
+        "order_id": "1762780015",
+        "user_id": 7739382928,
+        "username": "daryuyuy",
+        "phone": "996707171752",
+        "total": 825,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 19,
+                "name": "Вишня абрикос",
+                "price": 825,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-10 13:06:55"
+    },
+    {
+        "order_id": "1762799364",
+        "user_id": 6538990205,
+        "username": "Kalykovz",
+        "phone": "+996505426437",
+        "total": 825,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 18,
+                "name": "DragonFire",
+                "price": 825,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-10 18:29:24"
+    },
+    {
+        "order_id": "1762836534",
+        "user_id": 7382261103,
+        "username": "o000al",
+        "phone": "+996 509 191 110",
+        "total": 2400,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 4,
+                "name": "Кислый лайм",
+                "price": 2400,
+                "cost_price": 1900,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-11 04:48:54"
+    },
+    {
+        "order_id": "1762841574",
+        "user_id": 704628714,
+        "username": null,
+        "phone": "0703704325",
+        "total": 825,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 18,
+                "name": "Грейпфрут Ананас",
+                "price": 825,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-11 06:12:54"
+    },
+    {
+        "order_id": "1762846018",
+        "user_id": 6704968320,
+        "username": "mg_gog",
+        "phone": "+996221583106",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 11,
+                "name": "Icecool 9 Stars",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-11 07:26:58"
+    },
+    {
+        "order_id": "1762847250",
+        "user_id": 1213553342,
+        "username": "MekaDK",
+        "phone": "0776790630",
+        "total": 2000,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 0,
+                "name": "Мята Дыня",
+                "price": 2000,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-11 07:47:30"
+    },
+    {
+        "order_id": "1762848084",
+        "user_id": 1017774267,
+        "username": "fuckfuuckkk",
+        "phone": "+996 999 013 661",
+        "total": 825,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 21,
+                "name": "Мармеладные мишки",
+                "price": 825,
+                "cost_price": 0,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-11 08:01:24"
+    },
+    {
+        "order_id": "1762849522",
+        "user_id": 862543595,
+        "username": "bozulanov",
+        "phone": "0709287979",
+        "total": 2000,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 0,
+                "name": "3 Touch blue",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            },
+            {
+                "category": "Одноразки",
+                "index": 5,
+                "name": "Алоэ виноград",
+                "price": 1200,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-11 08:25:22"
+    },
+    {
+        "order_id": "1762850640",
+        "user_id": 7738697625,
+        "username": null,
+        "phone": "0706040122",
+        "total": 3000,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 4,
+                "name": "5 Touch Black",
+                "price": 800,
+                "cost_price": 400,
+                "qty": 1
+            },
+            {
+                "category": "Одноразки",
+                "index": 5,
+                "name": "Кактус лимон",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-11 08:44:00"
+    },
+    {
+        "order_id": "1762852494",
+        "user_id": 6412970831,
+        "username": "Kattyamoya",
+        "phone": "+996 704315468",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 9,
+                "name": "50",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-11 09:14:54"
+    },
+    {
+        "order_id": "1762853139",
+        "user_id": 7811636683,
+        "username": null,
+        "phone": "0502793488",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 16,
+                "name": "Клубника",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-11 09:25:39"
+    },
+    {
+        "order_id": "1762855516",
+        "user_id": 5461612227,
+        "username": "BustEven",
+        "phone": "+996 755 403018",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 20,
+                "name": "Фруктовый Панч Burn",
+                "price": 800,
+                "cost_price": 0,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-11 10:05:16"
+    },
+    {
+        "order_id": "1762857098",
+        "user_id": 7497622119,
+        "username": "featcrime",
+        "phone": "+996 709100178",
+        "total": 450,
+        "items": [
+            {
+                "category": "Картриджи",
+                "index": 0,
+                "name": "Vaporesso",
+                "price": 450,
+                "cost_price": 250,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-11 10:31:38"
+    },
+    {
+        "order_id": "1762857823",
+        "user_id": 1636163914,
+        "username": "Bbbbbgli",
+        "phone": "+996508078272",
+        "total": 1200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 5,
+                "name": "Алоэ виноград",
+                "price": 1200,
+                "cost_price": 2200,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-11 10:43:43"
+    },
+    {
+        "order_id": "1762860064",
+        "user_id": 7008572135,
+        "username": "Pppphjnb",
+        "phone": "+99670215373",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 12,
+                "name": "Redbull Тропик Фрукты",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-11 11:21:04"
+    },
+    {
+        "order_id": "1762861765",
+        "user_id": 1244590672,
+        "username": "skrzss",
+        "phone": "+996 559 233 403",
+        "total": 450,
+        "items": [
+            {
+                "category": "Картриджи",
+                "index": 0,
+                "name": "Vaporesso",
+                "price": 450,
+                "cost_price": 250,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-11 11:49:25"
+    },
+    {
+        "order_id": "1762865233",
+        "user_id": 1038725182,
+        "username": "TT_URAHARA",
+        "phone": "+996700280605",
+        "total": 809,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 11,
+                "name": "Redbull Черника",
+                "price": 809,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-11 12:47:13"
+    },
+    {
+        "order_id": "1762865335",
+        "user_id": 5552898153,
+        "username": "Xcxxccccx",
+        "phone": "Дом1 квартира 10",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 8,
+                "name": "24mg",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-11 12:48:55"
+    },
+    {
+        "order_id": "1762866064",
+        "user_id": 7811636683,
+        "username": null,
+        "phone": "+996 502 793488",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 16,
+                "name": "Клубника",
+                "price": 800,
+                "cost_price": 0,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-11 13:01:04"
+    },
+    {
+        "order_id": "1762867019",
+        "user_id": 7125593987,
+        "username": "Va1peroz",
+        "phone": "+996704043843",
+        "total": 1200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 4,
+                "name": "Кислое яблоко",
+                "price": 1200,
+                "cost_price": 800,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-11 13:16:59"
+    },
+    {
+        "order_id": "1762875881",
+        "user_id": 5881289301,
+        "username": "elzrrx",
+        "phone": "+996703886852",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 11,
+                "name": "Сливочный пломбир",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-11 15:44:41"
+    },
+    {
+        "order_id": "1762876038",
+        "user_id": 793107457,
+        "username": "illakoval",
+        "phone": "+996 500 822 269",
+        "total": 3300,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 5,
+                "name": "Манговое мороженое",
+                "price": 3300,
+                "cost_price": 2200,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-11 15:47:18"
+    },
+    {
+        "order_id": "1762909812",
+        "user_id": 1750778733,
+        "username": "exttazzzyyy",
+        "phone": "+996702543046",
+        "total": 2300,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 2,
+                "name": "Черника Мята",
+                "price": 2000,
+                "cost_price": 1300,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 01:10:12"
+    },
+    {
+        "order_id": "1762914462",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "66",
+        "total": 3328,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 31,
+                "name": "Ледяной Арбуз",
+                "price": 3300,
+                "cost_price": 2200,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 02:27:42"
+    },
+    {
+        "order_id": "1762914554",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "76",
+        "total": 2516,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 43,
+                "name": "Клубника Малина",
+                "price": 2400,
+                "cost_price": 1700,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 02:29:15"
+    },
+    {
+        "order_id": "1762915507",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "77",
+        "total": 2336,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 38,
+                "name": "Арбузный Лед",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 02:45:07"
+    },
+    {
+        "order_id": "1762915857",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "77",
+        "total": 2090.0,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 20,
+                "name": "Кислое Яблоко",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 02:50:57"
+    },
+    {
+        "order_id": "1762916294",
+        "user_id": 8172693975,
+        "username": "egogogl",
+        "phone": "77",
+        "total": 2506.22,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 20,
+                "name": "Кислое Яблоко",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 02:58:15"
+    },
+    {
+        "order_id": "1762916359",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "77",
+        "total": 2335.5,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 20,
+                "name": "Кислое Яблоко",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 02:59:19"
+    },
+    {
+        "order_id": "1762916557",
+        "user_id": 868133729,
+        "username": "sakulyu",
+        "phone": "+996997220105",
+        "total": 2400,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 42,
+                "name": "Малиновый Темный блеск",
+                "price": 2400,
+                "cost_price": 1700,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 03:02:37"
+    },
+    {
+        "order_id": "1762916961",
+        "user_id": 8172693975,
+        "username": "egogogl",
+        "phone": "77",
+        "total": 2506.22,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 20,
+                "name": "Кислое Яблоко",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 03:09:22"
+    },
+    {
+        "order_id": "1762917113",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "77",
+        "total": 2516.0,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 61,
+                "name": "Киви Маракуйя Гуава",
+                "price": 2400,
+                "cost_price": 1900,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 03:11:53"
+    },
+    {
+        "order_id": "1762917327",
+        "user_id": 525936515,
+        "username": "ryskulov0006",
+        "phone": "0709 777 315",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 0,
+                "name": "4 Touch",
+                "price": 800,
+                "cost_price": 400,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 03:15:27"
+    },
+    {
+        "order_id": "1762918735",
+        "user_id": 7739382928,
+        "username": "daryuyuy",
+        "phone": "707171752",
+        "total": 4800,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 40,
+                "name": "Тройная Ягода",
+                "price": 2400,
+                "cost_price": 1700,
+                "qty": 1
+            },
+            {
+                "category": "Одноразки",
+                "index": 42,
+                "name": "Малиновый Темный блеск",
+                "price": 2400,
+                "cost_price": 1700,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 03:38:55"
+    },
+    {
+        "order_id": "1762919840",
+        "user_id": 8307534263,
+        "username": "Vinostiko",
+        "phone": "+996704315468",
+        "total": 3300,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 21,
+                "name": "Ягодный Микс",
+                "price": 3300,
+                "cost_price": 2200,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 03:57:20"
+    },
+    {
+        "order_id": "1762920195",
+        "user_id": 8172693975,
+        "username": "egogogl",
+        "phone": "66",
+        "total": 3290.3,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 20,
+                "name": "Кислое Яблоко",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            },
+            {
+                "category": "Снюс",
+                "index": 0,
+                "name": "4 Touch",
+                "price": 800,
+                "cost_price": 400,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 04:03:15"
+    },
+    {
+        "order_id": "1762921675",
+        "user_id": 8172693975,
+        "username": "egogogl",
+        "phone": "77",
+        "total": 2528.0,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 38,
+                "name": "Арбузный Лед",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 04:27:55"
+    },
+    {
+        "order_id": "1762921723",
+        "user_id": 8172693975,
+        "username": "egogogl",
+        "phone": "33",
+        "total": 4400.0,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 38,
+                "name": "Арбузный Лед",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 2
+            }
+        ],
+        "created_at": "2025-11-12 04:28:44"
+    },
+    {
+        "order_id": "1762921944",
+        "user_id": 8172693975,
+        "username": "egogogl",
+        "phone": "737",
+        "total": 6600.0,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 38,
+                "name": "Арбузный Лед",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 3
+            }
+        ],
+        "created_at": "2025-11-12 04:32:24"
+    },
+    {
+        "order_id": "1762922746",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "33",
+        "total": 2630.0,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 42,
+                "name": "Малиновый Темный блеск",
+                "price": 2400,
+                "cost_price": 1700,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 04:45:46"
+    },
+    {
+        "order_id": "1762923433",
+        "user_id": 7739382928,
+        "username": "daryuyuy",
+        "phone": "707171752",
+        "total": 5150.0,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 40,
+                "name": "Тройная Ягода",
+                "price": 2400,
+                "cost_price": 1700,
+                "qty": 1
+            },
+            {
+                "category": "Одноразки",
+                "index": 42,
+                "name": "Малиновый Темный блеск",
+                "price": 2400,
+                "cost_price": 1700,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 04:57:13"
+    },
+    {
+        "order_id": "1762927977",
+        "user_id": 5838297103,
+        "username": "LaUmka",
+        "phone": "+996995444354",
+        "total": 2400,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 40,
+                "name": "Сакура Виноград",
+                "price": 2400,
+                "cost_price": 1700,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 06:12:57"
+    },
+    {
+        "order_id": "1762927977",
+        "user_id": 5838297103,
+        "username": "LaUmka",
+        "phone": "+996995444354",
+        "total": 2400,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 40,
+                "name": "Сакура Виноград",
+                "price": 2400,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 06:20:05"
+    },
+    {
+        "order_id": "1762928699",
+        "user_id": 1107956298,
+        "username": "Yuukun580",
+        "phone": "+996500518965",
+        "total": 2750.0,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 39,
+                "name": "Черника Малина",
+                "price": 2400,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 06:27:53"
+    },
+    {
+        "order_id": "1762928699",
+        "user_id": 1107956298,
+        "username": "Yuukun580",
+        "phone": "+996500518965",
+        "total": 2750.0,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 39,
+                "name": "Черника Малина",
+                "price": 2400,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 06:32:16"
+    },
+    {
+        "order_id": "1762935447",
+        "user_id": 1314873741,
+        "username": null,
+        "phone": "+996552548558",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 0,
+                "name": "4 Touch",
+                "price": 800,
+                "cost_price": 400,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 08:17:27"
+    },
+    {
+        "order_id": "1762928699",
+        "user_id": 1107956298,
+        "username": "Yuukun580",
+        "phone": "+996500518965",
+        "total": 2750.0,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 39,
+                "name": "Черника Малина",
+                "price": 2400,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 08:54:29"
+    },
+    {
+        "order_id": "1762942336",
+        "user_id": 639939701,
+        "username": "cxxks",
+        "phone": "+996 999 466 446",
+        "total": 4400,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 53,
+                "name": "Лайм Кола",
+                "price": 2400,
+                "cost_price": 1900,
+                "qty": 1
+            },
+            {
+                "category": "Одноразки",
+                "index": 1,
+                "name": "Арбузная Жвачка",
+                "price": 2000,
+                "cost_price": 1300,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 10:12:16"
+    },
+    {
+        "order_id": "1762944675",
+        "user_id": 7087889272,
+        "username": "ele4kA5605",
+        "phone": "0551446640",
+        "total": 2000,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 7,
+                "name": "Зеленое Яблоко",
+                "price": 2000,
+                "cost_price": 1300,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 10:51:15"
+    },
+    {
+        "order_id": "1762942336",
+        "user_id": 639939701,
+        "username": "cxxks",
+        "phone": "+996 999 466 446",
+        "total": 4400,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 53,
+                "name": "Лайм Кола",
+                "price": 2400,
+                "qty": 1
+            },
+            {
+                "category": "Одноразки",
+                "index": 1,
+                "name": "Арбузная Жвачка",
+                "price": 2000,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 10:52:10"
+    },
+    {
+        "order_id": "1762944675",
+        "user_id": 7087889272,
+        "username": "ele4kA5605",
+        "phone": "0551446640",
+        "total": 2000,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 7,
+                "name": "Зеленое Яблоко",
+                "price": 2000,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 10:57:48"
+    },
+    {
+        "order_id": "1762947938",
+        "user_id": 538769787,
+        "username": "qwerty1234567890_goodone",
+        "phone": "+996702569221",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 15,
+                "name": "Ежевика Черника Малина",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 11:45:38"
+    },
+    {
+        "order_id": "1762947938",
+        "user_id": 538769787,
+        "username": "qwerty1234567890_goodone",
+        "phone": "+996702569221",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 15,
+                "name": "Ежевика Черника Малина",
+                "price": 2200,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 12:04:40"
+    },
+    {
+        "order_id": "1762950030",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "+996 555 123 456",
+        "total": 3300,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 29,
+                "name": "Ледяной Арбуз",
+                "price": 3300,
+                "cost_price": 2200,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 12:20:30"
+    },
+    {
+        "order_id": "1762950030",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "+996 555 123 456",
+        "total": 3300,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 29,
+                "name": "Ледяной Арбуз",
+                "price": 3300,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 12:20:45"
+    },
+    {
+        "order_id": "1762958369",
+        "user_id": 961181100,
+        "username": "blttv07",
+        "phone": "+996 555 306 906",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 0,
+                "name": "4 Touch",
+                "price": 800,
+                "cost_price": 400,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-12 14:39:29"
+    },
+    {
+        "order_id": "1763017236",
+        "user_id": 659663471,
+        "username": "Danny_dev_l",
+        "phone": "+996776057444",
+        "total": 2650.0,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 54,
+                "name": "Ананас Сливы Лайм Мята",
+                "price": 2300,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 08:46:04"
+    },
+    {
+        "order_id": "1762958764",
+        "user_id": 1375683895,
+        "username": "Sharc08",
+        "phone": "+996 501 214581",
+        "total": 2750.0,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 46,
+                "name": "Клубника Арбуз",
+                "price": 2400,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 08:46:17"
+    },
+    {
+        "order_id": "1763023997",
+        "user_id": 1762520058,
+        "username": "Ukorae",
+        "phone": "+996 703 879 919",
+        "total": 6600,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 20,
+                "name": "Ягодный Микс",
+                "price": 3300,
+                "cost_price": 2200,
+                "qty": 2
+            }
+        ],
+        "created_at": "2025-11-13 08:53:17"
+    },
+    {
+        "order_id": "1763024127",
+        "user_id": 1807152147,
+        "username": "Daneeeo",
+        "phone": "+996703879919",
+        "total": 3300,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 20,
+                "name": "Ягодный Микс",
+                "price": 3300,
+                "cost_price": 2200,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 08:55:27"
+    },
+    {
+        "order_id": "1763024127",
+        "user_id": 1807152147,
+        "username": "Daneeeo",
+        "phone": "+996703879919",
+        "total": 3300,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 20,
+                "name": "Ягодный Микс",
+                "price": 3300,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 08:56:28"
+    },
+    {
+        "order_id": "1763026387",
+        "user_id": 5026451545,
+        "username": "litsemerWAKA",
+        "phone": "22813377",
+        "total": 17600,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 18,
+                "name": "Огурец Ледяной Лайм",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            },
+            {
+                "category": "Одноразки",
+                "index": 19,
+                "name": "Кислое Яблоко",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 2
+            },
+            {
+                "category": "Одноразки",
+                "index": 17,
+                "name": "Кислый Мармелад",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 2
+            },
+            {
+                "category": "Одноразки",
+                "index": 16,
+                "name": "Ягоды и Виноград",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 2
+            },
+            {
+                "category": "Одноразки",
+                "index": 15,
+                "name": "Ежевика Черника Малина",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 09:33:07"
+    },
+    {
+        "order_id": "1763028272",
+        "user_id": 862234761,
+        "username": "Junusov",
+        "phone": "7мкр 53/2",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 14,
+                "name": "Forest Berry Jam Raspberry",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 10:04:32"
+    },
+    {
+        "order_id": "1763028272",
+        "user_id": 862234761,
+        "username": "Junusov",
+        "phone": "7мкр 53/2",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 14,
+                "name": "Forest Berry Jam Raspberry",
+                "price": 800,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 10:05:39"
+    },
+    {
+        "order_id": "1763028578",
+        "user_id": 7164449789,
+        "username": "aabdygulov10",
+        "phone": "+996550535025",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 9,
+                "name": "Cherry Ice",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 10:09:38"
+    },
+    {
+        "order_id": "1763028578",
+        "user_id": 7164449789,
+        "username": "aabdygulov10",
+        "phone": "+996550535025",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 9,
+                "name": "Cherry Ice",
+                "price": 800,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 10:18:35"
+    },
+    {
+        "order_id": "1763028272",
+        "user_id": 862234761,
+        "username": "Junusov",
+        "phone": "7мкр 53/2",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 14,
+                "name": "Forest Berry Jam Raspberry",
+                "price": 800,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 10:18:39"
+    },
+    {
+        "order_id": "1763028272",
+        "user_id": 862234761,
+        "username": "Junusov",
+        "phone": "7мкр 53/2",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 14,
+                "name": "Forest Berry Jam Raspberry",
+                "price": 800,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 10:33:37"
+    },
+    {
+        "order_id": "1763028578",
+        "user_id": 7164449789,
+        "username": "aabdygulov10",
+        "phone": "+996550535025",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 9,
+                "name": "Cherry Ice",
+                "price": 800,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 10:33:39"
+    },
+    {
+        "order_id": "1763032098",
+        "user_id": 6198965790,
+        "username": "Fur_no",
+        "phone": "+996501810654",
+        "total": 2000,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 3,
+                "name": "Черная смородина",
+                "price": 2000,
+                "cost_price": 1300,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 11:08:18"
+    },
+    {
+        "order_id": "1763032098",
+        "user_id": 6198965790,
+        "username": "Fur_no",
+        "phone": "+996501810654",
+        "total": 2000,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 3,
+                "name": "Черная смородина",
+                "price": 2000,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 11:14:40"
+    },
+    {
+        "order_id": "1763032098",
+        "user_id": 6198965790,
+        "username": "Fur_no",
+        "phone": "+996501810654",
+        "total": 2000,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 3,
+                "name": "Черная смородина",
+                "price": 2000,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 11:52:44"
+    },
+    {
+        "order_id": "1763034802",
+        "user_id": 514561343,
+        "username": "aidanakai",
+        "phone": "996556125957",
+        "total": 2350.0,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 6,
+                "name": "Зеленое Яблоко",
+                "price": 2000,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 12:14:40"
+    },
+    {
+        "order_id": "1763036209",
+        "user_id": 7811636683,
+        "username": null,
+        "phone": "+996 502 793488",
+        "total": 1150.0,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 1,
+                "name": "Черная Смородина",
+                "price": 800,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 12:22:21"
+    },
+    {
+        "order_id": "1763036209",
+        "user_id": 7811636683,
+        "username": null,
+        "phone": "+996 502 793488",
+        "total": 1150.0,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 1,
+                "name": "Черная Смородина",
+                "price": 800,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 12:34:25"
+    },
+    {
+        "order_id": "1763040970",
+        "user_id": 612549902,
+        "username": null,
+        "phone": "0700175005",
+        "total": 2000,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 4,
+                "name": "Манго Ананас",
+                "price": 2000,
+                "cost_price": 1300,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 13:36:10"
+    },
+    {
+        "order_id": "1763041403",
+        "user_id": 1131964473,
+        "username": "axuenno_991",
+        "phone": "+996777125355",
+        "total": 2400,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 42,
+                "name": "Ледяной Виноград",
+                "price": 2400,
+                "cost_price": 1900,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 13:43:23"
+    },
+    {
+        "order_id": "1763041403",
+        "user_id": 1131964473,
+        "username": "axuenno_991",
+        "phone": "+996777125355",
+        "total": 2400,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 42,
+                "name": "Ледяной Виноград",
+                "price": 2400,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 13:49:23"
+    },
+    {
+        "order_id": "1763041661",
+        "user_id": 1020992274,
+        "username": "StalkerSkayt",
+        "phone": "+996501993666",
+        "total": 2350.0,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 4,
+                "name": "Манго Ананас",
+                "price": 2000,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 13:49:40"
+    },
+    {
+        "order_id": "1763041661",
+        "user_id": 1020992274,
+        "username": "StalkerSkayt",
+        "phone": "+996501993666",
+        "total": 2350.0,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 4,
+                "name": "Манго Ананас",
+                "price": 2000,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 13:49:54"
+    },
+    {
+        "order_id": "1763045455",
+        "user_id": 665648235,
+        "username": "ussmolly",
+        "phone": "0703165626",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 12,
+                "name": "Ежевика Черника Малина",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 14:50:55"
+    },
+    {
+        "order_id": "1763046532",
+        "user_id": 1376877198,
+        "username": "proklyat9",
+        "phone": "+996509055999",
+        "total": 1600,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 22,
+                "name": "Ежевика Гуава",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 2
+            }
+        ],
+        "created_at": "2025-11-13 15:08:52"
+    },
+    {
+        "order_id": "1763046769",
+        "user_id": 1376877198,
+        "username": "proklyat9",
+        "phone": "+996509055999",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 22,
+                "name": "Ежевика Гуава",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 15:12:49"
+    },
+    {
+        "order_id": "1763054693",
+        "user_id": 6525707059,
+        "username": "skiter_musor",
+        "phone": "+996500082907",
+        "total": 2400,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 38,
+                "name": "Ежевика Клюква",
+                "price": 2400,
+                "cost_price": 1900,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 17:24:53"
+    },
+    {
+        "order_id": "1763054693",
+        "user_id": 6525707059,
+        "username": "skiter_musor",
+        "phone": "+996500082907",
+        "total": 2400,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 38,
+                "name": "Ежевика Клюква",
+                "price": 2400,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 17:47:07"
+    },
+    {
+        "order_id": "1763046769",
+        "user_id": 1376877198,
+        "username": "proklyat9",
+        "phone": "+996509055999",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 22,
+                "name": "Ежевика Гуава",
+                "price": 800,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-13 18:13:41"
+    },
+    {
+        "order_id": "1763095849",
+        "user_id": 5793815593,
+        "username": "masyaniqaa",
+        "phone": "+996 500 767 554",
+        "total": 1000,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 37,
+                "name": "Виноград King",
+                "price": 1000,
+                "cost_price": 500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-14 04:50:49"
+    },
+    {
+        "order_id": "1763096370",
+        "user_id": 5793815593,
+        "username": "masyaniqaa",
+        "phone": "+996 500 767 554",
+        "total": 1000,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 34,
+                "name": "Виноград King",
+                "price": 1000,
+                "cost_price": 500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-14 04:59:30"
+    },
+    {
+        "order_id": "1763098059",
+        "user_id": 834119559,
+        "username": "AlexMslT",
+        "phone": "+996 555 724201",
+        "total": 9900,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 51,
+                "name": "Ледяной Арбуз",
+                "price": 3300,
+                "cost_price": 2200,
+                "qty": 1
+            },
+            {
+                "category": "Одноразки",
+                "index": 19,
+                "name": "Манговое мороженое",
+                "price": 3300,
+                "cost_price": 2200,
+                "qty": 2
+            }
+        ],
+        "created_at": "2025-11-14 05:27:39"
+    },
+    {
+        "order_id": "1763091156",
+        "user_id": 557214074,
+        "username": "McuWop",
+        "phone": "0550074949",
+        "total": 1175.0,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 26,
+                "name": "Манго Банан",
+                "price": 825,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-14 06:29:41"
+    },
+    {
+        "order_id": "1763096827",
+        "user_id": 1339375204,
+        "username": "pas_w",
+        "phone": "+996551337263",
+        "total": 800.0,
+        "items": [
+            {
+                "category": "Картриджи",
+                "index": 0,
+                "name": "Vaporesso",
+                "price": 450,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-14 06:29:48"
+    },
+    {
+        "order_id": "1763098059",
+        "user_id": 834119559,
+        "username": "AlexMslT",
+        "phone": "+996 555 724201",
+        "total": 9900,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 51,
+                "name": "Ледяной Арбуз",
+                "price": 3300,
+                "qty": 1
+            },
+            {
+                "category": "Одноразки",
+                "index": 19,
+                "name": "Манговое мороженое",
+                "price": 3300,
+                "qty": 2
+            }
+        ],
+        "created_at": "2025-11-14 06:29:50"
+    },
+    {
+        "order_id": "1763104659",
+        "user_id": 1038725182,
+        "username": "TT_URAHARA",
+        "phone": "+996 700 280 605",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 11,
+                "name": "DragonFire",
+                "price": 800,
+                "cost_price": 390,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-14 07:17:39"
+    },
+    {
+        "order_id": "1763104659",
+        "user_id": 1038725182,
+        "username": "TT_URAHARA",
+        "phone": "+996 700 280 605",
+        "total": 800,
+        "items": [
+            {
+                "category": "Снюс",
+                "index": 11,
+                "name": "DragonFire",
+                "price": 800,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-14 07:30:41"
+    },
+    {
+        "order_id": "1763107714",
+        "user_id": 8039892822,
+        "username": null,
+        "phone": "0505505212 Айпери",
+        "total": 3300,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 21,
+                "name": "Тройное Манго",
+                "price": 3300,
+                "cost_price": 2200,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-14 08:08:34"
+    },
+    {
+        "order_id": "1763107714",
+        "user_id": 8039892822,
+        "username": null,
+        "phone": "0505505212 Айпери",
+        "total": 3300,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 21,
+                "name": "Тройное Манго",
+                "price": 3300,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-14 08:11:00"
+    },
+    {
+        "order_id": "1763110192",
+        "user_id": 919042858,
+        "username": "yasharqa001",
+        "phone": "+996990500129",
+        "total": 3300,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 18,
+                "name": "Клубника Арбуз",
+                "price": 3300,
+                "cost_price": 2200,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-14 08:49:52"
+    },
+    {
+        "order_id": "1763110192",
+        "user_id": 919042858,
+        "username": "yasharqa001",
+        "phone": "+996990500129",
+        "total": 3300,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 18,
+                "name": "Клубника Арбуз",
+                "price": 3300,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-14 09:01:18"
+    },
+    {
+        "order_id": "1763113302",
+        "user_id": 8032865165,
+        "username": "imash099",
+        "phone": "+996 500 052 652",
+        "total": 2528.0,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 11,
+                "name": "Клюква Лимон",
+                "price": 2200,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-14 09:42:08"
+    },
+    {
+        "order_id": "1763114387",
+        "user_id": 6066041636,
+        "username": "cexfy",
+        "phone": "+996552034339",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 14,
+                "name": "Кислый Мармелад",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-14 09:59:47"
+    },
+    {
+        "order_id": "1763114387",
+        "user_id": 6066041636,
+        "username": "cexfy",
+        "phone": "+996552034339",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 14,
+                "name": "Кислый Мармелад",
+                "price": 2200,
+                "qty": 1
+            },
+            {
+                "category": "Картриджи",
+                "index": 0,
+                "name": "Vaporesso",
+                "price": 450,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-14 10:01:10"
+    },
+    {
+        "order_id": "1763116740",
+        "user_id": 1301576581,
+        "username": "Aigul5599",
+        "phone": "+996775475110",
+        "total": 2400,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 40,
+                "name": "Киви Маракуйя Гуава",
+                "price": 2400,
+                "cost_price": 1900,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-14 10:39:00"
+    },
+    {
+        "order_id": "1763116740",
+        "user_id": 1301576581,
+        "username": "Aigul5599",
+        "phone": "+996775475110",
+        "total": 2400,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 40,
+                "name": "Киви Маракуйя Гуава",
+                "price": 2400,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-14 10:39:36"
+    },
+    {
+        "order_id": "1763117033",
+        "user_id": 7703964921,
+        "username": "ssez1q",
+        "phone": "0709563408",
+        "total": 2000,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 7,
+                "name": "Персик Ягоды",
+                "price": 2000,
+                "cost_price": 1300,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-14 10:43:53"
+    },
+    {
+        "order_id": "1763117033",
+        "user_id": 7703964921,
+        "username": "ssez1q",
+        "phone": "0709563408",
+        "total": 2000,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 7,
+                "name": "Персик Ягоды",
+                "price": 2000,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-14 10:47:24"
+    },
+    {
+        "order_id": "1763117669",
+        "user_id": 1413090018,
+        "username": "N_Kozhinova",
+        "phone": "±996 507 961400",
+        "total": 5050.0,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 42,
+                "name": "Клубника Банан",
+                "price": 2300,
+                "qty": 1
+            },
+            {
+                "category": "Одноразки",
+                "index": 37,
+                "name": "Двойное Яблоко",
+                "price": 2400,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-14 11:02:43"
+    },
+    {
+        "order_id": "1763120148",
+        "user_id": 5644622900,
+        "username": "wardendbd",
+        "phone": "+996555281175",
+        "total": 2200,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 13,
+                "name": "Ягоды и Виноград",
+                "price": 2200,
+                "cost_price": 1500,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-14 11:35:48"
+    },
+    {
+        "order_id": "1763123754",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "77",
+        "total": 1016.0,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 1,
+                "name": "HH",
+                "price": 666,
+                "qty": 2
+            }
+        ],
+        "created_at": "2025-11-15 00:35:56"
+    },
+    {
+        "order_id": "1763123777",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "77",
+        "total": 1332,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 1,
+                "name": "HH",
+                "price": 666,
+                "cost_price": 66,
+                "qty": 2
+            }
+        ],
+        "created_at": "2025-11-15 00:36:17"
+    },
+    {
+        "order_id": "1763123777",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "77",
+        "total": 1332,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 1,
+                "name": "HH",
+                "price": 666,
+                "qty": 2
+            }
+        ],
+        "created_at": "2025-11-15 00:36:19"
+    },
+    {
+        "order_id": "1763123905",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "66",
+        "total": 666,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 1,
+                "name": "HH",
+                "price": 666,
+                "cost_price": 66,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-15 00:38:25"
+    },
+    {
+        "order_id": "1763123905",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "66",
+        "total": 666,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 1,
+                "name": "HH",
+                "price": 666,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-15 00:38:26"
+    },
+    {
+        "order_id": "1763124004",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "77",
+        "total": 666,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 1,
+                "name": "HH",
+                "price": 666,
+                "cost_price": 66,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-15 00:40:04"
+    },
+    {
+        "order_id": "1763124004",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "77",
+        "total": 666,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 1,
+                "name": "HH",
+                "price": 666,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-15 00:40:06"
+    },
+    {
+        "order_id": "1763124278",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "33",
+        "total": 666,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 1,
+                "name": "HH",
+                "price": 666,
+                "cost_price": 66,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-15 00:44:38"
+    },
+    {
+        "order_id": "1763124278",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "33",
+        "total": 666,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 1,
+                "name": "HH",
+                "price": 666,
+                "qty": 2
+            }
+        ],
+        "created_at": "2025-11-15 00:44:39"
+    },
+    {
+        "order_id": "1763124394",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "33",
+        "total": 1682.0,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 1,
+                "name": "HH",
+                "price": 666,
+                "qty": 2
+            }
+        ],
+        "created_at": "2025-11-15 00:46:36"
+    },
+    {
+        "order_id": "1763124757",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "66",
+        "total": 666,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 1,
+                "name": "HH",
+                "price": 666,
+                "cost_price": 66,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-15 00:52:37"
+    },
+    {
+        "order_id": "1763125031",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "77",
+        "total": 666,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 1,
+                "name": "HH",
+                "price": 666,
+                "cost_price": 66,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-15 00:57:11"
+    },
+    {
+        "order_id": "1763125224",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "33",
+        "total": 1332,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 1,
+                "name": "HH",
+                "price": 666,
+                "cost_price": 66,
+                "qty": 2
+            }
+        ],
+        "created_at": "2025-11-15 01:00:24"
+    },
+    {
+        "order_id": "1763143909",
+        "user_id": 8172693975,
+        "username": "egogogl",
+        "phone": "33",
+        "total": 666,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 1,
+                "name": "HH",
+                "price": 666,
+                "cost_price": 66,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-15 00:11:49"
+    },
+    {
+        "order_id": "1763145191",
+        "user_id": 928750738,
+        "username": "lor3xxl",
+        "phone": "33",
+        "total": 1009.34,
+        "items": [
+            {
+                "category": "Одноразки",
+                "index": 1,
+                "name": "HH",
+                "price": 666,
+                "qty": 1
+            }
+        ],
+        "created_at": "2025-11-15 00:33:17"
+    }
+]

@@ -1,0 +1,45 @@
+{
+    "Одноразки": [
+        {
+            "name": "Hh",
+            "price": 777,
+            "cost": 77,
+            "stock": 72,
+            "brand": "Puffs",
+            "capacity": 7777
+        },
+        {
+            "name": "HH",
+            "price": 666,
+            "cost": 66,
+            "stock": 42,
+            "brand": "Waka",
+            "capacity": 6666
+        }
+    ],
+    "Жидкости": [
+        {
+            "name": "Juice 5%",
+            "price": 700,
+            "cost": 400
+        }
+    ],
+    "Картриджи": [
+        {
+            "name": "Vaporesso",
+            "price": 450,
+            "cost": 250,
+            "stock": 0
+        }
+    ],
+    "Снюс": [
+        {
+            "name": "4 Touch",
+            "price": 800,
+            "cost": 400,
+            "stock": 9,
+            "brand": "LYFT",
+            "strength": "4 touch"
+        }
+    ]
+}

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "1763145191",
+    "user_id": 928750738,
+    "username": "lor3xxl",
+    "phone": "33",
+    "total": 1009.34,
+    "address": "hh",
+    "delivery": "Личный Курьер (300-400 сом, Оплата при получении)",
+    "items": [
+      {
+        "category": "Одноразки",
+        "index": 1,
+        "name": "HH",
+        "price": 666,
+        "qty": 1
+      }
+    ],
+    "status": "confirmed",
+    "created_at": "2025-11-15 00:33:11",
+    "discount_applied": true,
+    "discount_percent": 1.0,
+    "discount_amount": 6.66
+  }
+]

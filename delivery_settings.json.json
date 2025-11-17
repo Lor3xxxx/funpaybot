@@ -1,0 +1,20 @@
+{
+  "yandex": {
+    "title": "🚗 Yandex Доставка",
+    "description": "Предоплата, быстрая доставка по городу.",
+    "price": 250,
+    "active": true
+  },
+  "courier": {
+    "title": "🚶 Личный Курьер",
+    "description": "Оплата при получении",
+    "price": 350,
+    "active": true
+  },
+  "regions": {
+    "title": "✈️ В Регионы",
+    "description": "Предоплата, доставка 1-2 дня.",
+    "price": 300,
+    "active": false
+  }
+}
